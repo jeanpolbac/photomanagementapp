@@ -39,3 +39,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Local configuration with secrets
+application-local.properties
+src/main/resources/application-local.properties
